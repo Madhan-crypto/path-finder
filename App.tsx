@@ -7,6 +7,7 @@ import SelfReflection from './components/SelfReflection';
 import ScenarioArchitect from './components/ScenarioArchitect';
 import UserProfile from './components/UserProfile';
 import { analyzeCareerPath } from './services/geminiService';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 const App: React.FC = () => {
   const [step, setStep] = useState<QuizStep>(QuizStep.START);
@@ -335,6 +336,7 @@ const App: React.FC = () => {
           animation: spin-slow 12s linear infinite;
         }
       `}</style>
+      <SpeedInsights />
     </div>
   );
 };
